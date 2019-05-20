@@ -1,0 +1,13 @@
+* Welcome to the dokumentation wiki!
+
+* IP-adress för Gig0/0: 192.168.1.1
+255.255.255.0
+
+* Access Point name: VV, VV2, VV3, VV4, VV5
+Passphrase for VV: Wild1x8f
+* VV2: Wild1x8f
+* VV3: Wild1x8f
+* VV4: Wild1x8f
+* VV5: Wild1x8f
+
+
