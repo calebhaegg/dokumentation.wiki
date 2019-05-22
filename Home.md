@@ -10,4 +10,11 @@ Passphrase for VV: Wild1x8f
 * VV4: Wild1x8f
 * VV5: Wild1x8f
 
+Windows server
+* Språk: Svenska
+* Installera nu
+* Windows Server 2016 (Desktop)
+* Anpassad: Bara avancerad dator
+* Namn: Adminstratör
+* Komma på en lösenord
 
