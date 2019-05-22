@@ -17,4 +17,12 @@ Windows server
 * Anpassad: Bara avancerad dator
 * Namn: Adminstratör
 * Komma på en lösenord
+* Guiden: Lägg till roller och funktioner
+* Lägg till funktioner
+ - Active Directory Domain Services
+ - DNS-Server
+* Installera
+
+Distributionskonfiguration
+Lägg till ny skog
 
