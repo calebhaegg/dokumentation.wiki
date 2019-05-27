@@ -19,29 +19,27 @@ Windows server
 * Komma på en lösenord
 * Guiden: Lägg till roller och funktioner
 * Lägg till funktioner
- - Active Directory Domain Services
- - DNS-Server
+ * Active Directory Domain Services
+ *  DNS-Server
 * Installera
 
 -Distributionskonfiguration
-* Lägg till ny skog
-- Rotdomän: VV.se
+* Lägg till ny skog:
+  * Rotdomän: VV.se
 * Skapa DNS-alternativ
 * Netbiosnamn: VV
 * Installera 
 
 -Aktiviteter
-* Active Directory
--Användare och datorer
+* Active Directory: Användare och datorer
 *  VV.se
--Organisationenhet
-* Umeå
--Groups:
+-Organisationenhet: Umeå
+Groups:
 * Chefer
 * Adminstratörer
 * Arktitekter
 * IT-support
--Användare: Ekonom1
--Lösenord: Evalu1on
+Användare: Ekonom1
+Lösenord: Evalu1on
 
 
