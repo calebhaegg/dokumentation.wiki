@@ -29,7 +29,19 @@ Lägg till ny skog
 Skapa DNS-alternativ
 Netbiosnamn: VV
 Installera 
-Active Directory
--Användare och datorer
+
+Aktiviteter
+* Active Directory
+Användare och datorer
+- VV.se
+Organisationenhet
+* Umeå
+Groups:
+* Chefer
+* Adminstratörer
+* Arktitekter
+* IT-support
+Användare: Ekonom1
+Lösenord: Evalu1on
 
 
