@@ -30,7 +30,7 @@ Windows server
 * Netbiosnamn: VV
 * Installera 
 
-Aktiviteter
+-Aktiviteter
 * Active Directory
 -Användare och datorer
 *  VV.se
