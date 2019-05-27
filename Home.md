@@ -25,4 +25,11 @@ Windows server
 
 Distributionskonfiguration
 Lägg till ny skog
+- Rotdomän: VV.se
+Skapa DNS-alternativ
+Netbiosnamn: VV
+Installera 
+Active Directory
+-Användare och datorer
+
 
