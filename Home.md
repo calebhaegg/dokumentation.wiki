@@ -23,25 +23,25 @@ Windows server
  - DNS-Server
 * Installera
 
-Distributionskonfiguration
-Lägg till ny skog
+-Distributionskonfiguration
+* Lägg till ny skog
 - Rotdomän: VV.se
-Skapa DNS-alternativ
-Netbiosnamn: VV
-Installera 
+* Skapa DNS-alternativ
+* Netbiosnamn: VV
+* Installera 
 
 Aktiviteter
 * Active Directory
-Användare och datorer
-- VV.se
-Organisationenhet
+-Användare och datorer
+*  VV.se
+-Organisationenhet
 * Umeå
-Groups:
+-Groups:
 * Chefer
 * Adminstratörer
 * Arktitekter
 * IT-support
-Användare: Ekonom1
-Lösenord: Evalu1on
+-Användare: Ekonom1
+-Lösenord: Evalu1on
 
 
